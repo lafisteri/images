@@ -762,8 +762,9 @@
   "159.0.8154.107": {
     "chrome_deb_version": "159.0.8154.107-1",
     "chromedriver_version": "159.0.8154.107",
-    "status": "pending",
-    "attempts": 0,
-    "created_at": "2026-12-16T01:53:03Z"
+    "status": "publishing",
+    "attempts": 1,
+    "created_at": "2026-12-16T01:53:03Z",
+    "last_attempt_at": "2026-12-16T01:53:15Z"
   }
 }
