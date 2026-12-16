@@ -758,5 +758,12 @@
     "published_at": "2026-12-09T19:58:22Z",
     "image": "lafisteri/vnc_chrome:159.0.8154.58",
     "image_tag": "159.0.8154.58"
+  },
+  "159.0.8154.107": {
+    "chrome_deb_version": "159.0.8154.107-1",
+    "chromedriver_version": "159.0.8154.107",
+    "status": "pending",
+    "attempts": 0,
+    "created_at": "2026-12-16T01:53:03Z"
   }
 }
