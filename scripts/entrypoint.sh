@@ -35,7 +35,7 @@ import_root_cas() {
   local pem_file
   local p12_file
 
-  if ! env | grep -q '^ROOT_CA_'; then
+  if ! grep -q '^ROOT_CA_' < <(env); then
     return
   fi
 
@@ -76,7 +76,7 @@ apply_chrome_policies() {
   local policy_value
   local updated
 
-  if ! env | grep -q '^CH_POLICY_'; then
+  if ! grep -q '^CH_POLICY_' < <(env); then
     return
   fi
 
